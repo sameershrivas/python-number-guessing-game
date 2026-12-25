@@ -36,5 +36,3 @@ A simple number guessing game built using Python. The computer generates a rando
 - Keep guessing until you find the correct number.
 - The game displays the total number of guesses.
 
-## 👨‍💻 Author
-Sameer Shrivas
