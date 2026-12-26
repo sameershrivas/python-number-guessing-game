@@ -30,7 +30,7 @@ A simple number guessing game built using Python. The computer generates a rando
    python app.py
    ```
 
-## 🎯 How to Play
+# 🎯 How to Play
 - Enter a number between 1 and 200.
 - If your guess is too low or too high, the game will give you a hint.
 - Keep guessing until you find the correct number.
