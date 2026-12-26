@@ -2,7 +2,7 @@
 
 A simple number guessing game built using Python. The computer generates a random number between 1 and 200, and the player has to guess the correct number.
 
-## 🚀 Features
+# 🚀 Features
 - Random number generation
 - Checks whether the guess is too high or too low
 - Invalid input handling
