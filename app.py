@@ -1,4 +1,4 @@
-## number guessing game
+## number guessing game using python
 import random
 
 lowest_num = 1
